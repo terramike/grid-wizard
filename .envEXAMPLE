@@ -99,7 +99,10 @@ AI_COOLDOWN_SEC=30
 
 # ==== RISK (GLOBAL STOP) ====
 # If mid <= GLOBAL_SL_RLUSD, bot flattens exposure using SL_DISCOUNT_BPS from best bid.
-GLOBAL_SL_RLUSD=2.30
+# 0 = OFF (the app's built-in default). WARNING: the old sample value of 2.30 sat above
+# market price and would have triggered an immediate flatten. Do not raise this above 0
+# unless you understand exactly what it does.
+GLOBAL_SL_RLUSD=0
 SL_DISCOUNT_BPS=24
 GLOBAL_SL_SELL_BPS=0
 
