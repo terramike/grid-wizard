@@ -1,3 +1,14 @@
+> ## ⚠️ ARCHIVED — DO NOT RUN WITH LIVE FUNDS
+>
+> This project is unmaintained and has been archived. An independent code review on 2026-12-29 found bugs that can lose money, including:
+>
+> - Earlier sample settings shipped a global stop-loss of $2.30 while XRP trades well below that — copying the sample could trigger an immediate sell of everything above the reserve. The sample is now set to 0 (off).
+> - The manual "buy XRP" path miscalculates order size and its price cap.
+> - The distance/age order-cancel modes cancel the opposite orders from what their names say.
+> - Orders can be logged as "placed" when the ledger never accepted them.
+>
+> The code stays visible for reference and for existing license holders. It is not recommended for use with live funds.
+
 # The Grid Wizard v2 (XRP/RLUSD)
 
 Source-available grid trader for XRP/RLUSD with **strict caps + pending queue**, **side throttles**, **toggleable auto-cancel**, and optional **reserve relief**.
